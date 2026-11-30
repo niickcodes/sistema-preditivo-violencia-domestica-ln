@@ -130,6 +130,6 @@ Os gráficos solicitados são gerados dinamicamente e salvos na pasta `graficos/
   - **Dataset bruto (`DatasetLitoral.xlsx`):** 244,64 MB, com mais de 687 mil registros da SSP-SP, disponível no Google Drive: https://drive.google.com/drive/folders/1MrDPBL4o2rAvL-P-lF6UniGpAZT27rA6?usp=sharing
   - **Execução imediata:** os arquivos já processados e o modelo treinado (`litoral_norte_limpo.csv`, `litoral_norte_tratado.csv` e `melhor_modelo_ml.joblib`, totalizando **5.758 ocorrências únicas** no Litoral Norte após deduplicação) já estão incluídos neste repositório.
 
-- **Autoras (Disciplina CARCDSI):**
+- **Autoras**
   - **Nicoli dos Santos**
   - **Raissa Pereira Patricio**
